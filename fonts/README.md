@@ -1,0 +1,1 @@
+Subset WOFF files of Instrument Serif, Geist and Geist Mono (printable ASCII plus a few arrows and symbols), embedded into the cards by `scripts/render.mjs`. All three are under the SIL Open Font License 1.1 (https://openfontlicense.org).

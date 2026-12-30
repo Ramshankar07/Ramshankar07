@@ -1,16 +1,14 @@
-<h1 align="center">Hi 👋, I'm Ramshankar</h1>
+<!-- Every card is an animated SVG drawn by scripts/render.mjs and refreshed daily by .github/workflows/cards.yml.
+     The gaps between cards are part of the pictures, so keep each row on one line with no spaces between images.
+     Layout inspired by github.com/AVIVASHISHTA29. -->
+<div align="center">
+<a href="https://ramshankar-bhuvaneswaran.com"><img src="./cards/hero.svg" width="100%" alt="Ramshankar Bhuvaneswaran, Research Collaborator at Cincinnatus. I build LLM systems with customers, and the training, serving and GPU kernels underneath them." /></a><br>
+<img src="./cards/heatmap.svg" width="100%" alt="My GitHub contributions over the last year, day by day" /><br>
+<img src="./cards/activity.svg" width="100%" alt="Contributions in the last 12 months by month, with my longest streak, busiest day and two pull requests merged upstream in transformers and LLVM" /><br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/title-dark.svg" /><img src="./cards/title-light.svg" width="100%" alt="What I'm working on" /></picture><br>
+<a href="https://github.com/Ramshankar07/Kernel-Writer-RL"><img src="./cards/repo-kernel-writer-rl.svg" width="33.333%" alt="Kernel-Writer-RL: an LLM agent writes Triton kernels, and a GPU benchmark is the reward" /></a><a href="https://github.com/Ramshankar07/tts-engine-dig"><img src="./cards/repo-tts-engine-dig.svg" width="33.333%" alt="tts-engine-dig: one text-to-speech model served on three engines and compared" /></a><a href="https://github.com/Ramshankar07/bitskip"><img src="./cards/repo-bitskip.svg" width="33.333%" alt="bitskip: how quantization and early exit behave when one LLM uses both" /></a>
+</div>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=ramshankar07&label=Profile%20views&color=0e75b6&style=flat" alt="ramshankar07" /> </p>
-
-## Research Interests
-
-- GPU kernel optimization and low-level performance engineering
-- Model quantization and precision-efficient inference
-
-## 💻 Tech Stack
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![R](https://img.shields.io/badge/R-Programming-green) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) 
-
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![Langchain Library](https://img.shields.io/badge/Langchain%20Library-Python-blue) ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-Transformers-orange)
-
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![CUDA](https://img.shields.io/badge/CUDA-11.2-76B900.svg)	![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=Docker&logoColor=white)
-
+<p align="center">
+<a href="https://ramshankar-bhuvaneswaran.com">website</a> &nbsp;/&nbsp; <a href="https://linkedin.com/in/ramshankarb">linkedin</a> &nbsp;/&nbsp; <a href="https://ramshankar07.substack.com">substack</a> &nbsp;/&nbsp; <a href="https://cal.com/ramshankar07">book a call</a>
+</p>
